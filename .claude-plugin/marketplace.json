@@ -1,0 +1,11 @@
+{
+  "name": "sitoanorma",
+  "owner": { "name": "Magazzini UFO", "url": "https://magazziniufo.it" },
+  "plugins": [
+    {
+      "name": "sitoanorma",
+      "source": "./",
+      "description": "Checklist e implementazione di cookie banner, consenso, embed, moduli e footer per siti italiani."
+    }
+  ]
+}

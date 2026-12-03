@@ -1,0 +1,9 @@
+{
+  "name": "sitoanorma",
+  "description": "Checklist e implementazione di cookie banner, consenso, embed, moduli e footer per siti italiani.",
+  "version": "0.1.0",
+  "author": { "name": "Magazzini UFO", "url": "https://magazziniufo.it" },
+  "homepage": "https://sitoanorma.it/sviluppatori/",
+  "repository": "https://github.com/sitoanorma/skills",
+  "license": "MIT"
+}
