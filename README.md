@@ -14,7 +14,7 @@
 English: [README.en.md](README.en.md)
 
 La skill `sitoanorma` insegna agli agenti di programmazione (Claude Code, Codex, Cursor e altri) cosa serve a un sito
-di un'attività italiana e come ottenerlo con i pacchetti open source SitoANorma:
+di un'attività italiana e come ottenerlo con i pacchetti source-available SitoANorma:
 
 - checklist: banner con «Rifiuta» pari ad «Accetta», blocco preventivo, cookie e privacy policy, «Preferenze cookie»,
   P.IVA e dati societari nel footer, moduli con consenso, font locali, accessibilità di base;
@@ -70,4 +70,4 @@ professionista.
 
 ## Licenza
 
-MIT © [Magazzini UFO](https://magazziniufo.it)
+Source-available ([FSL-1.1-MIT](LICENSE)) © [Magazzini UFO](https://magazziniufo.it): uso libero sui propri siti e progetti, vietato offrirlo come prodotto o servizio concorrente; ogni versione diventa MIT dopo 2 anni.

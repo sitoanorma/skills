@@ -14,7 +14,7 @@
 Italiano: [README.md](README.md)
 
 The `sitoanorma` skill teaches coding agents (Claude Code, Codex, Cursor and others) what a website for an Italian
-business needs and how to get there with the open source SitoANorma packages:
+business needs and how to get there with the source-available SitoANorma packages:
 
 - checklist: "Reject" as prominent as "Accept", prior blocking, cookie and privacy policy, "Cookie preferences" link,
   VAT number and company details in the footer, forms with consent, local fonts, basic accessibility;
@@ -63,4 +63,4 @@ compliance; cookie policy, privacy policy and notices should be reviewed by a pr
 
 ## License
 
-MIT © [Magazzini UFO](https://magazziniufo.it)
+Source-available ([FSL-1.1-MIT](LICENSE)) © [Magazzini UFO](https://magazziniufo.it): free to use on your own sites and projects, not allowed to be offered as a competing product or service; every version becomes MIT after 2 years.
