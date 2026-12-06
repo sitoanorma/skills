@@ -49,11 +49,11 @@ Elenco completo: [README](https://github.com/sitoanorma/cookie-banner#opzioni).
 Marca gli elementi con la categoria; restano inerti finché la categoria non è accettata:
 
 ```html
-<script type="text/plain" data-legal-category="analytics"
+<script type="text/plain" data-legal-category="analytics" data-legal-service="google-analytics"
         data-legal-src="https://www.googletagmanager.com/gtag/js?id=G-XXXX"></script>
 
-<iframe data-legal-category="marketing" title="Video"
-        data-legal-src="https://www.youtube.com/embed/VIDEO"></iframe>
+<iframe data-legal-category="marketing" data-legal-service="youtube" title="Video"
+        data-legal-src="https://www.youtube-nocookie.com/embed/VIDEO"></iframe>
 ```
 
 Categorie: `preferences`, `analytics`, `marketing`. I cookie tecnici (`necessary`) non chiedono consenso. Se non trova

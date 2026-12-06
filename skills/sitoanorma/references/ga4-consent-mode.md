@@ -34,9 +34,9 @@ Regole:
   </script>
   <script src="/js/cookie-banner.min.js"></script>
   <!-- 3. GA4, bloccato fino al consenso -->
-  <script type="text/plain" data-legal-category="analytics"
+  <script type="text/plain" data-legal-category="analytics" data-legal-service="google-analytics"
           data-legal-src="https://www.googletagmanager.com/gtag/js?id=G-XXXX"></script>
-  <script type="text/plain" data-legal-category="analytics">
+  <script type="text/plain" data-legal-category="analytics" data-legal-service="google-analytics">
     gtag('js', new Date());
     gtag('config', 'G-XXXX');
   </script>

@@ -35,6 +35,9 @@ moduli di contatto o newsletter, footer, cookie policy e privacy policy, font.
 8. **Font locali**: niente `fonts.googleapis.com`/`fonts.gstatic.com` dal browser; servi i file dal proprio dominio.
 9. **Accessibilità di base**: `lang="it"`, contrasto sufficiente, etichette vere nei moduli, focus visibile,
    banner usabile da tastiera, `title` sugli iframe.
+10. **Standard `data-legal`**: marca script ed embed bloccati, comandi del banner, link legali, dati dell'azienda e
+    moduli con gli attributi `data-legal-*`, così banner, scanner e agenti li riconoscono
+    ([references/data-legal.md](references/data-legal.md)).
 
 ## Implementazione
 
@@ -48,6 +51,7 @@ Scegli il riferimento in base allo stack e leggilo solo quando serve:
 | WordPress | [references/wordpress.md](references/wordpress.md) |
 | GA4 / Google Tag Manager con Consent Mode v2 | [references/ga4-consent-mode.md](references/ga4-consent-mode.md) |
 | Video, mappe e widget di terze parti | [references/embed.md](references/embed.md) |
+| Attributi `data-legal` (qualsiasi stack, banner proprio) | [references/data-legal.md](references/data-legal.md) |
 
 Per verifiche e link a guide e pacchetti: [references/verifica-e-link.md](references/verifica-e-link.md).
 
@@ -64,6 +68,7 @@ invece di inventarla.
 - P.IVA o ragione sociale mancanti nel footer.
 - Caselle di consenso (privacy o newsletter) già spuntate; newsletter obbligatoria per inviare un messaggio.
 - Nessun modo di riaprire le preferenze dopo la prima scelta.
+- Iframe bloccati con `src` (caricano subito): serve `data-legal-src`; comandi del banner su `<div>` invece di `<button>`.
 
 ## Prima di chiudere il lavoro
 

@@ -21,6 +21,7 @@ di un'attività italiana e come ottenerlo con i pacchetti open source SitoANorma
 - implementazione per [HTML](skills/sitoanorma/references/html.md), [Astro](skills/sitoanorma/references/astro.md),
   [Next.js](skills/sitoanorma/references/next.md), [WordPress](skills/sitoanorma/references/wordpress.md),
   [GA4 e Consent Mode v2](skills/sitoanorma/references/ga4-consent-mode.md) ed [embed](skills/sitoanorma/references/embed.md);
+- lo [standard aperto `data-legal`](https://github.com/sitoanorma/data-legal) per marcare banner, script bloccati, footer e moduli ([riferimento](skills/sitoanorma/references/data-legal.md));
 - errori frequenti e [verifica finale](skills/sitoanorma/references/verifica-e-link.md).
 
 ## Installazione

@@ -21,6 +21,7 @@ business needs and how to get there with the open source SitoANorma packages:
 - implementation for [HTML](skills/sitoanorma/references/html.md), [Astro](skills/sitoanorma/references/astro.md),
   [Next.js](skills/sitoanorma/references/next.md), [WordPress](skills/sitoanorma/references/wordpress.md),
   [GA4 and Consent Mode v2](skills/sitoanorma/references/ga4-consent-mode.md) and [embeds](skills/sitoanorma/references/embed.md);
+- the open [`data-legal` standard](https://github.com/sitoanorma/data-legal) for marking up banners, blocked scripts, footers and forms ([reference](skills/sitoanorma/references/data-legal.md));
 - common mistakes and [final checks](skills/sitoanorma/references/verifica-e-link.md).
 
 The skill content is in Italian, because it targets Italian websites.
