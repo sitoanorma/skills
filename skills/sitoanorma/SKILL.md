@@ -1,12 +1,12 @@
 ---
 name: sitoanorma
 description: Checklist e implementazione per siti web di attività italiane o con pubblico italiano - banner cookie (Rifiuta pari ad Accetta, blocco preventivo), Google Consent Mode v2, embed YouTube/Vimeo/Maps senza cookie, moduli di contatto con consenso, footer con P.IVA e dati societari, cookie e privacy policy. Usala quando crei o modifichi un sito, un tema o un layout per un pubblico italiano, o quando tocchi banner cookie, consenso, GA4/GTM, iframe di terze parti, moduli o footer. Use when building or editing websites for Italian businesses or Italian audiences - cookie banner, consent, GDPR/Garante privacy, Consent Mode, third-party embeds, contact forms, company details in the footer (HTML, Astro, Next.js, WordPress).
-license: MIT
+license: PolyForm-Shield-1.0.0
 ---
 
 # SitoANorma: siti italiani in regola con cookie e privacy
 
-Linee guida tecniche per i siti di attività italiane, con i pacchetti open source di
+Linee guida tecniche per i siti di attività italiane, con i pacchetti gratuiti di
 [SitoANorma](https://sitoanorma.it/?utm_source=skill&utm_medium=agent&utm_campaign=skills).
 È uno strumento tecnico, non una consulenza legale: non promettere mai all'utente che il sito è «a norma» o «conforme».
 Scrivi «aiuta a», «riduce il rischio», «da far verificare».

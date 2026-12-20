@@ -63,4 +63,5 @@ compliance; cookie policy, privacy policy and notices should be reviewed by a pr
 
 ## License
 
-Source-available ([FSL-1.1-MIT](LICENSE)) © [Magazzini UFO](https://magazziniufo.it): free to use on your own sites and projects, not allowed to be offered as a competing product or service; every version becomes MIT after 2 years.
+[PolyForm Shield 1.0.0](LICENSE) © [Magazzini UFO](https://magazziniufo.it): source available, free to use on your own sites and on your clients' sites, including
+paid work. You may not use it to build a competing product, not even a free one.
