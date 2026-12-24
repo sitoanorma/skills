@@ -14,15 +14,15 @@
 English: [README.en.md](README.en.md)
 
 La skill `sitoanorma` insegna agli agenti di programmazione (Claude Code, Codex, Cursor e altri) cosa serve a un sito
-di un'attività italiana e come ottenerlo con i pacchetti source-available SitoANorma:
+di un'attività italiana e come ottenerlo con i pacchetti SitoANorma, a codice visibile:
 
 - checklist: banner con «Rifiuta» pari ad «Accetta», blocco preventivo, cookie e privacy policy, «Preferenze cookie»,
   P.IVA e dati societari nel footer, moduli con consenso, font locali, accessibilità di base;
 - implementazione per [HTML](skills/sitoanorma/references/html.md), [Astro](skills/sitoanorma/references/astro.md),
   [Next.js](skills/sitoanorma/references/next.md), [WordPress](skills/sitoanorma/references/wordpress.md),
   [GA4 e Consent Mode v2](skills/sitoanorma/references/ga4-consent-mode.md) ed [embed](skills/sitoanorma/references/embed.md);
-- lo [standard aperto `data-legal`](https://github.com/sitoanorma/data-legal) per marcare banner, script bloccati, footer e moduli ([riferimento](skills/sitoanorma/references/data-legal.md));
-- errori frequenti e [verifica finale](skills/sitoanorma/references/verifica-e-link.md).
+- lo [standard aperto `data-legal`](https://github.com/sitoanorma/data-legal) (bozza 0.1) per marcare banner, script bloccati, footer e moduli ([riferimento](skills/sitoanorma/references/data-legal.md));
+- [norme da citare](skills/sitoanorma/references/normativa.md), errori frequenti e [verifica finale](skills/sitoanorma/references/verifica-e-link.md).
 
 ## Installazione
 

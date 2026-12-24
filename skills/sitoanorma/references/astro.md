@@ -53,7 +53,7 @@ import CompanyInfo from '@sitoanorma/astro/CompanyInfo.astro';
 ---
 <footer>
   <CompanyInfo
-    name="Rossi" legalForm="S.r.l." vat="01234567890" address="Via Roma 1, 20100 Milano (MI)"
+    name="Rossi" legalForm="S.r.l." vat="01234567890" address="Via Roma 1, 20121 Milano (MI)"
     rea="MI-1234567" capital="10.000 € i.v." pec="rossi@pec.it" as="address"
   />
   <CookiePreferencesLink class="footer-link">Gestisci i cookie</CookiePreferencesLink>

@@ -1,7 +1,7 @@
 # Standard `data-legal` 0.1
 
-Attributi HTML per marcare le parti legali del sito, così banner, scanner e agenti le riconoscono. Specifica completa:
-<https://github.com/sitoanorma/data-legal/blob/main/SPEC.md>. Usali sempre, anche con un banner diverso da SitoANorma.
+Bozza pubblica. Attributi HTML per marcare le parti legali del sito, così banner, scanner e agenti le riconoscono.
+Specifica completa: <https://github.com/sitoanorma/data-legal/blob/main/SPEC.md>. Usali sempre, anche con un banner diverso da SitoANorma.
 Lo standard dichiara, non certifica: non dire all'utente che gli attributi rendono il sito conforme.
 
 ## Nell'`<head>`
@@ -25,6 +25,8 @@ Lo standard dichiara, non certifica: non dire all'utente che gli attributi rendo
 ```
 
 - `type="text/plain"` sugli script, **mai `src` sugli iframe**: usa `data-legal-src`.
+- `data-legal-src`: solo indirizzi `http:`, `https:` o relativi; mai `javascript:` o `data:`.
+- Quello che è `necessary` non si blocca.
 - Script ES module: aggiungi `data-legal-type="module"`.
 - Categorie: `necessary`, `preferences`, `analytics`, `marketing` (più valori separati da spazi = servono tutti).
 - `data-legal-service`: id in minuscolo con trattini. Id comuni: `google-analytics`, `google-tag-manager`, `google-ads`,
@@ -61,7 +63,7 @@ Valori: `accept`, `reject`, `settings`, `save`, `close` (= rifiuta), `reopen`. C
 
 Campi: `name`, `legal-form`, `vat`, `tax-code`, `address`, `rea`, `capital`, `pec`, `email`, `phone`. Ruoli dei link:
 `privacy-policy`, `cookie-policy`, `accessibility-statement`, `terms`, `legal-notes`, `whistleblowing`. Sulle pagine
-stesse, metti il ruolo sul `<main>`.
+stesse, metti il ruolo sul `<main>`. Un valore tuo, fuori dalla specifica, inizia con `x-`.
 
 ## Moduli
 

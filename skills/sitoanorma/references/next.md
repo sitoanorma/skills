@@ -94,7 +94,7 @@ export function MappaOLink() {
 import { CompanyInfo, CookiePreferencesLink, Embed } from '@sitoanorma/next';
 import '@sitoanorma/embed/css'; // una volta, nel layout
 
-<CompanyInfo name="Rossi" legalForm="S.r.l." vat="01234567890" address="Via Roma 1, 20100 Milano (MI)"
+<CompanyInfo name="Rossi" legalForm="S.r.l." vat="01234567890" address="Via Roma 1, 20121 Milano (MI)"
              rea="MI-1234567" capital="10.000 € i.v." pec="rossi@pec.it" as="address" />
 
 <Embed provider="youtube" videoId="dQw4w9WgXcQ" title="Presentazione" />

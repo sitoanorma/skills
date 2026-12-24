@@ -1,7 +1,7 @@
 # HTML statico con @sitoanorma/cookie-banner
 
-Pacchetto: [@sitoanorma/cookie-banner](https://www.npmjs.com/package/@sitoanorma/cookie-banner) (0.20).
-Nessuna dipendenza, nessuna richiesta esterna.
+Pacchetto: [@sitoanorma/cookie-banner](https://www.npmjs.com/package/@sitoanorma/cookie-banner), dalla
+0.21. Nessuna dipendenza, nessuna richiesta esterna.
 
 ## Installazione
 
@@ -9,14 +9,15 @@ Nessuna dipendenza, nessuna richiesta esterna.
 npm i @sitoanorma/cookie-banner
 ```
 
-Copia `dist/cookie-banner.min.js` tra i file statici del sito (consigliato, nessun CDN), oppure:
+Copia `node_modules/@sitoanorma/cookie-banner/dist/cookie-banner.min.js` tra i file statici del sito (consigliato).
+Da CDN, per una prova veloce (la CDN riceve l'IP dei visitatori: in produzione servi il file dal tuo dominio):
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/@sitoanorma/cookie-banner@0/dist/cookie-banner.min.js"></script>
 ```
 
-Build disponibili: `cookie-banner.min.js` (logo e credito SitoANorma), `cookie-banner.neutral.min.js` (aspetto neutro,
-senza logo), `cookie-banner.esm.js` (`import { init } from '@sitoanorma/cookie-banner'`), `cookie-banner.css`.
+Build disponibili: `cookie-banner.min.js` (aspetto SitoANorma), `cookie-banner.neutral.min.js` (grigi e font di sistema),
+`cookie-banner.esm.js` (`import { init } from '@sitoanorma/cookie-banner'`), `cookie-banner.css` (con `injectCss: false`).
 
 ## Configurazione
 
@@ -39,9 +40,13 @@ Nell'`<head>`, prima di ogni script di terze parti:
 ```
 
 Opzioni utili: `look` (`'sitoanorma'` o `'neutral'`), `theme` (`'auto'`, `'light'`, `'dark'`, `'class'` con
-`darkSelector`, predefinito `'html.dark'`), `brand` (`'sitoanorma'` o `'none'`), `reopenButton`
-(`'bottom-left'`, `'bottom-right'`, `{ position, label: false }`, `false`), `lang` (`'it'`/`'en'`), `texts`,
-`googleConsentMode`, `maxAgeMonths` (predefinito 6), `categories`, `record` (URL per salvare la prova del consenso).
+`darkSelector`, predefinito `'html.dark'`), `reopenButton` (`'bottom-left'`, `'bottom-right'`,
+`{ position, label: true }` per mostrare anche la scritta, `false`), `lang` (`'it'`/`'en'`), `texts`,
+`googleConsentMode`, `maxAgeMonths` (predefinito 6), `categories`, `lockScroll` (predefinito `true`: la pagina non scorre
+finché non si sceglie), `reloadOnRevoke` (predefinito `true`), `cookieDomain` (per i sottodomini), `nonce` (CSP),
+`record` (URL del proprio server, o funzione, per salvare la prova del consenso).
+Non usare `credit` (senza effetto dalla 0.21) né `brand: 'none'` (senza effetto dalla 0.23): il logo SitoANorma nel
+banner fa parte del pacchetto gratuito.
 Elenco completo: [README](https://github.com/sitoanorma/cookie-banner#opzioni).
 
 ## Blocco di script ed embed
@@ -63,7 +68,7 @@ Per video e mappe con segnaposto curato vedi [embed.md](embed.md).
 
 ## Preferenze cookie nel footer
 
-Con `reopenButton: false` aggiungi un link, perché il visitatore deve poter cambiare idea:
+Aggiungilo sempre; con `reopenButton: false` è indispensabile, perché il visitatore deve poter cambiare idea:
 
 ```html
 <a href="#" data-legal-action="reopen">Preferenze cookie</a>
@@ -77,7 +82,7 @@ Usa il markup dello standard `data-legal` (lo stesso generato dai componenti Ast
 <address data-legal="company-info">
   <span data-legal-field="name">Rossi</span> <span data-legal-field="legal-form">S.r.l.</span>
   · P.IVA <span data-legal-field="vat">01234567890</span>
-  · Sede legale <span data-legal-field="address">Via Roma 1, 20100 Milano (MI)</span>
+  · Sede legale <span data-legal-field="address">Via Roma 1, 20121 Milano (MI)</span>
 </address>
 ```
 

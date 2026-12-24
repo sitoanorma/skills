@@ -28,7 +28,8 @@ Regole:
       policyVersion: '2026-12-01',
       cookiePolicyUrl: '/cookie-policy',
       googleConsentMode: true,
-      services: [{ id: 'ga4', name: 'Google Analytics 4', category: 'analytics', provider: 'Google Ireland Ltd',
+      services: [{ id: 'google-analytics', name: 'Google Analytics 4', category: 'analytics',
+                   provider: 'Google Ireland Ltd',
                    cookies: [{ name: '_ga', duration: '2 anni' }, { name: '_ga_*', duration: '2 anni' }] }]
     };
   </script>
@@ -59,7 +60,8 @@ const js = consentDefaultSnippet({ waitForUpdate: 500 }); // stringa JavaScript,
 ## Google Tag Manager
 
 GTM carica a sua volta altri tag: trattalo come `marketing` (così lo classifica l'autoMark di `@sitoanorma/astro`) e
-blocca lo snippet `gtm.js` allo stesso modo. Nei framework:
+blocca lo snippet `gtm.js` allo stesso modo. Il `<noscript>` con l'iframe `ns.html` di GTM va tolto: non passa dal
+consenso. Nei framework:
 
 - Astro: `consentMode: true` nell'integrazione, vedi [astro.md](astro.md).
 - Next.js: `<SitoanormaConsent consentMode/>` e `<ConsentScript/>`, vedi [next.md](next.md).
