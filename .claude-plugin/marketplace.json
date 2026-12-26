@@ -1,6 +1,6 @@
 {
   "name": "sitoanorma",
-  "owner": { "name": "Magazzini UFO", "url": "https://magazziniufo.it" },
+  "owner": { "name": "SitoANorma", "url": "https://sitoanorma.it" },
   "plugins": [
     {
       "name": "sitoanorma",
